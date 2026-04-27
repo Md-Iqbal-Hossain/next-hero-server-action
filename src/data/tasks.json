@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Next.js tutorial",
+    "description": "Finish learning App Router and data fetching",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-05-01"
+  },
+  {
+    "id": 2,
+    "title": "Practice JavaScript array methods",
+    "description": "Focus on map, filter, reduce",
+    "status": "in-progress",
+    "priority": "medium",
+    "dueDate": "2026-05-02"
+  },
+  {
+    "id": 3,
+    "title": "Build simple pagination project",
+    "description": "Create UI with next/prev buttons",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-05-03"
+  },
+  {
+    "id": 4,
+    "title": "Learn Git basics",
+    "description": "Commit, push, pull, branch",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2026-04-28"
+  },
+  {
+    "id": 5,
+    "title": "Watch React hooks tutorial",
+    "description": "Understand useState and useEffect",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-05-04"
+  },
+  {
+    "id": 6,
+    "title": "Create REST API using json-server",
+    "description": "Setup db.json and endpoints",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-05-05"
+  },
+  {
+    "id": 7,
+    "title": "Read about SSR, SSG, ISR",
+    "description": "Understand differences in Next.js",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-05-06"
+  },
+  {
+    "id": 8,
+    "title": "Design simple UI layout",
+    "description": "Use Tailwind CSS for styling",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2026-04-29"
+  },
+  {
+    "id": 9,
+    "title": "Fix bugs in project",
+    "description": "Resolve fetch errors and UI issues",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-05-07"
+  },
+  {
+    "id": 10,
+    "title": "Deploy project",
+    "description": "Deploy on Vercel",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-05-08"
+  }
+]
